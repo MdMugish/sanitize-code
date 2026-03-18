@@ -1,0 +1,24 @@
+# Logs
+sanitizer-log-*.txt
+*.log
+
+# Reports
+sanitization-report.json
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test files (if any)
+test/
+tests/
+coverage/

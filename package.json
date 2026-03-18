@@ -1,0 +1,50 @@
+{
+  "name": "universal-code-sanitizer",
+  "version": "3.4.0",
+  "description": "Intelligent secret detection and sanitization for any codebase",
+  "main": "sanitize-code.js",
+  "bin": {
+    "sanitize-code": "./sanitize-code.js",
+    "sanitizer": "./sanitize-code.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "secret-detection",
+    "security",
+    "sanitization",
+    "code-scanner",
+    "api-keys",
+    "credentials",
+    "env-variables",
+    "security-tools",
+    "secret-scanning",
+    "code-security",
+    "hardcoded-secrets",
+    "password-detection",
+    "token-scanner",
+    "aws",
+    "stripe",
+    "github",
+    "openai"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/code-sanitizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/code-sanitizer/issues"
+  },
+  "homepage": "https://github.com/yourusername/code-sanitizer#readme",
+  "files": [
+    "sanitize-code.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
