@@ -39,6 +39,7 @@ node sanitize-code.js /path/to/your/project
 ```mermaid
 graph TB
     subgraph Input["📁 Input Layer"]
+        direction TB
         A[Project Directory] --> B[File Discovery]
         B --> C{File Filter}
         C -->|Process| D[Text Files]
@@ -47,23 +48,26 @@ graph TB
     end
 
     subgraph Detection["🔍 Detection Engine"]
+        direction TB
         D --> G[Phase 1: Known Patterns]
         D --> H[Phase 2: Context Analysis]
         D --> I[Phase 3: Entropy Detection]
         
-        G -->|150+ Regex Patterns| J[High Confidence Matches]
-        H -->|Variable Name Analysis| K[Medium Confidence Matches]
-        I -->|Randomness Detection| L[Low Confidence Matches]
+        G --> J[High Confidence Matches]
+        H --> K[Medium Confidence Matches]
+        I --> L[Low Confidence Matches]
     end
 
-    subgraph Analysis["⚖️  Analysis Layer"]
+    subgraph Analysis["⚖️ Analysis Layer"]
+        direction TB
         J --> M[Confidence Scoring]
         K --> M
         L --> M
-        M --> N[Severity Classification<br/>CRITICAL/HIGH/MEDIUM/LOW]
+        M --> N[Severity Classification]
     end
 
     subgraph Interactive["🎮 Interactive CLI"]
+        direction TB
         N --> O[Display Findings Table]
         O --> P{User Decision}
         P -->|replace all| Q[Replace Everything]
@@ -74,6 +78,7 @@ graph TB
     end
 
     subgraph Output["📝 Output Layer"]
+        direction TB
         Q --> V[Apply Replacements]
         R --> V
         S --> V
@@ -83,11 +88,32 @@ graph TB
         V --> Z[Environment Variable List]
     end
 
-    style Input fill:#e1f5ff
-    style Detection fill:#e8f5e9
-    style Analysis fill:#fff3e0
-    style Interactive fill:#f3e5f5
-    style Output fill:#ffebee
+    style A fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style B fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style C fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style D fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style E fill:#f5f5f5,stroke:#666,stroke-width:2px,color:#000
+    style F fill:#fff3cd,stroke:#856404,stroke-width:2px,color:#000
+    style G fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style H fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style I fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style J fill:#d4edda,stroke:#155724,stroke-width:2px,color:#000
+    style K fill:#fff3cd,stroke:#856404,stroke-width:2px,color:#000
+    style L fill:#f8d7da,stroke:#721c24,stroke-width:2px,color:#000
+    style M fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style N fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style O fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style P fill:#e2e3e5,stroke:#383d41,stroke-width:2px,color:#000
+    style Q fill:#d4edda,stroke:#155724,stroke-width:2px,color:#000
+    style R fill:#d1ecf1,stroke:#0c5460,stroke-width:2px,color:#000
+    style S fill:#fff3cd,stroke:#856404,stroke-width:2px,color:#000
+    style T fill:#d1ecf1,stroke:#0c5460,stroke-width:2px,color:#000
+    style U fill:#f8d7da,stroke:#721c24,stroke-width:2px,color:#000
+    style V fill:#ffffff,stroke:#333,stroke-width:2px,color:#000
+    style W fill:#d4edda,stroke:#155724,stroke-width:2px,color:#000
+    style X fill:#d1ecf1,stroke:#0c5460,stroke-width:2px,color:#000
+    style Y fill:#e2e3e5,stroke:#383d41,stroke-width:2px,color:#000
+    style Z fill:#fff3cd,stroke:#856404,stroke-width:2px,color:#000
 ```
 
 ---
